@@ -1,0 +1,73 @@
+/* 共通リセット */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #333;
+}
+
+/* ヘッダー */
+header {
+    background: #1e90ff;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+/* ナビゲーションバー */
+nav {
+    background: #f0f0f0;
+    padding: 0.5em;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 1em;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* メインコンテンツ */
+main {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 0 1em;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 1em;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* ボタンリンク（業績ページ用） */
+a.btn {
+    display: inline-block;
+    margin-top: 1em;
+    padding: 0.6em 1.2em;
+    background: #1e90ff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a.btn:hover {
+    background: #0066cc;
+}
+
+/* メールリンク（連絡先ページ用） */
+a.mail {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+a.mail:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,13 @@
+research_website/
+│
+├─ index.html
+├─ index_en.html
+├─ research.html
+├─ research_en.html
+├─ publications.html
+├─ publications_en.html
+├─ profile.html
+├─ profile_en.html
+├─ contact.html
+├─ contact_en.html
+└─ style.css
